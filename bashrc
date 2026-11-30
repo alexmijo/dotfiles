@@ -87,16 +87,7 @@ if [ "$color_prompt" = yes ]; then
 
         set_virtualenv
 
-        if [[ "$HOSTNAME" == "LAPTOP-QF6P1UQK" && "$USER" == "alexmijo" ]]
-        then
-            # Don't display my username and hostname if it's the usual ones
-            OUH=""
-        else
-            # Do display my username and hostname if at least one isn't its usual value
-            OUH="${WHITE}\u@\h"
-        fi
-
-        PS1="${debian_chroot:+($debian_chroot)}${PYTHON_VIRTUALENV}${OUH}${RED}\w${WHITE}>${EXCL}${DARKGREY}>${DEFAULTCOLOR} "
+        PS1="${debian_chroot:+($debian_chroot)}${PYTHON_VIRTUALENV}${RED}\w${WHITE}>${EXCL}${DARKGREY}>${DEFAULTCOLOR} "
     }
 else
     PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
